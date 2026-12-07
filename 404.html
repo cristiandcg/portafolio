@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Redirigiendo — Cristian Cano Gómez</title>
+    <script>
+      (function () {
+        var path = window.location.pathname;
+        var search = window.location.search;
+        var hash = window.location.hash;
+        if (!hash) {
+          var segments = path.split('/').filter(Boolean);
+          var base = segments.length > 1 ? '/' + segments[0] + '/' : '/';
+          window.location.replace(base + '#/' + (search || ''));
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p>Redirigiendo al portafolio de Cristian Cano Gómez...</p>
+    </noscript>
+  </body>
+</html>

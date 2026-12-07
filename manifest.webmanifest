@@ -1,0 +1,20 @@
+{
+  "name": "Cristian Cano Gómez — Portafolio & Archivo",
+  "short_name": "CCG Studio",
+  "description": "Portafolio personal y archivo de conocimiento de Cristian Cano Gómez: Casos de Éxito, Investigaciones UX, Artículos y Marcas.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0C0E",
+  "theme_color": "#0B0C0E",
+  "orientation": "portrait-primary",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
